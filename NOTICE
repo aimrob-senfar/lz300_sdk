@@ -1,0 +1,10 @@
+AMC LZ300 SDK
+
+Copyright (c) 2026 Shenzhen Senfar Intelligent Co., Ltd.
+Websites: https://www.aimrob.com/ and https://www.senfarx.ai/
+
+The common serial interface and Linux transport were adapted from the AMC
+LZ_567 SDK. The LZ300 protocol implementation follows the chassis firmware.
+Feedback fields were cross-checked against the AMC LZ300 ROS driver.
+
+This project is licensed under the Apache License 2.0.
